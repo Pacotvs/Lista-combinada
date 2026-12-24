@@ -273,3 +273,9 @@ https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
 #EXTINF:-1 group-title="Pluto TV - Canales",Comedy Central Pluto TV LatAm
 https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
+#EXTINF:-1 group-title="Estrella TV - Canales",Estrella TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Estrella TV - Canales",Estrella Games
+https://estrella-games-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Rakuten TV - Películas",MyTime Movie Network (España)
+https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
