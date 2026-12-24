@@ -51,14 +51,18 @@ https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
 #EXTINF:-1 group-title="Pluto TV - Canales",Comedy Central Pluto TV LatAm
 https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
-#EXTINF:-1 group-title="Pluto TV - Canales",MTV Classic LatAm
-https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
 #EXTINF:-1 group-title="Pluto TV - Canales",MTV en español
 https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
-#EXTINF:-1 group-title="Pluto TV - Canales",MTV Flow Latino
-https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 #EXTINF:-1 group-title="Pluto TV - Canales",MTV Pluto TV LatAm
 https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8
+#EXTINF:-1 group-title="Pluto TV - Música",MTV Biggest Pop LatAm
+https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
+#EXTINF:-1 group-title="Pluto TV - Música",MTV Classic LatAm
+https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
+#EXTINF:-1 group-title="Pluto TV - Música",MTV Flow Latino
+https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
+#EXTINF:-1 group-title="Pluto TV - Música",MTV Rocks LatAm
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
 #EXTINF:-1 group-title="Pluto TV - Películas",Adrenalina Pura TV
 https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTINF:-1 group-title="Pluto TV - Películas",Cine Adrenalina
@@ -231,16 +235,10 @@ https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="wedotv - Series",wedotv Amor
 https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
-#EXTINF:-1 tvg-id="StingrayClassica.ca@SD" tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Stingray - Canales",Stingray Classica
+#EXTINF:-1 tvg-id="StingrayClassica.ca@SD" tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Stingray - Música",Stingray Classica
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Internet Archive - Películas",El hotel eléctrico (1908)
-https://archive.org/download/ElHotelElectrico/SegundoDeChomn-ElHotelElectrico1905_512kb.mp4
-#EXTINF:-1 group-title="Internet Archive - Películas",El puño de hierro (1927)
-https://archive.org/download/ElPuoDeHierro1927/ElPuoDeHierro1927.mp4
-#EXTINF:-1 group-title="Internet Archive - Películas",El tren fantasma (1926)
-https://archive.org/download/ElTrenFantasma1926/ElTrenFantasma.mp4
-#EXTINF:-1 group-title="Internet Archive - Películas",Tepeyac (1917)
-https://archive.org/download/Tepeyac1917_220/Tepeyac1917.mp4
+#EXTINF:-1 group-title="Stingray - Música",Stingray iConcerts
+https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 #EXTINF:-1 group-title="Películas",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 group-title="Películas",Cine Friki
