@@ -1093,3 +1093,26 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=12863
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12864
 #EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/aguilaroja_c_1920x1080_0.jpg" group-title="RUN:TIME TV",Águila Roja
 https://djpkijcsi04ot.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-534sg92d7s442/aguro.m3u8
+
+#EXTINF:-1 group-title="Religiosos",María Visión HD (México)
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
+#EXTINF:-1 group-title="México",Imagen TV HD (Nacional)
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+#EXTINF:-1 group-title="México",Canal 10 HD (Chiapas)
+https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+#EXTINF:-1 group-title="México",Canal 10 HD (Durango)
+https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
+#EXTINF:-1 group-title="México",ICRTV Canal 12 HD (Colima)
+https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8
+#EXTINF:-1 group-title="México",Lobo TV HD (Durango)
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
+#EXTINF:-1 group-title="México",SET SICOM Canal 26.1 HD (Puebla)
+https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
+#EXTINF:-1 group-title="México",SIZART Canal 24 HD (Zacatecas)
+https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
+#EXTINF:-1 group-title="México",TRC Televisión HD (Campeche)
+https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
+#EXTINF:-1 group-title="México",TV BUAP HD (Puebla)
+https://tvenvivo.buap.mx/livestream/stream/index.m3u8
+#EXTINF:-1 group-title="México",Unison TV HD (Sonora)
+https://stream.unison.mx/hls/unisontvatem.m3u8
