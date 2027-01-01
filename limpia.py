@@ -1,4 +1,4 @@
-import urllib.request, urllib.error, urllib.parse, re, unicodedata, collections, concurrent.futures, json
+import urllib.request, urllib.error, urllib.parse, re, unicodedata, collections, concurrent.futures, json, time
 SRC='https://raw.githubusercontent.com/JMigue85/IPTV-SV/refs/heads/main/IPTVSV.m3u'
 req=urllib.request.Request(SRC,headers={'User-Agent':'Mozilla/5.0'})
 text=urllib.request.urlopen(req,timeout=60).read().decode('utf-8','ignore')
@@ -41,7 +41,8 @@ for e in cand:
 mex=re.compile(r'mexico|mexican|las estrellas|imagen tv|canal once|azteca|adn40|canal catorce|justicia tv|teleritmo|n\+')
 def test(e):
     code=0; body=b''
-    for attempt in range(2):
+    for attempt in range(3):
+        if attempt: time.sleep(8)
         try:
             r=urllib.request.Request(e['url'],headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64)','Accept':'*/*'})
             with urllib.request.urlopen(r,timeout=10) as resp:
@@ -51,7 +52,7 @@ def test(e):
             code=ex.code
             try: body=ex.read(1024)
             except Exception: pass
-            if code<500: break
+            if code<500 and code!=429: break
         except Exception:
             code=0
     ok=200<=code<400 if isinstance(code,int) else False
@@ -63,7 +64,7 @@ def test(e):
         ok=True; e['keep403']=True
     e['code']=code; e['ok']=ok
     return e
-with concurrent.futures.ThreadPoolExecutor(max_workers=32) as ex:
+with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
     list(ex.map(test,uniq))
 def base(e):
     n=norm(e['name'])
