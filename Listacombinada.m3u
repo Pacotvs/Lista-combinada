@@ -445,3 +445,28 @@ https://jmp2.uk/stvp-MX42000038S
 https://jmp2.uk/stvp-MXBC380000491
 #EXTINF:-1 group-title="Deportes",AYM Sports 1
 https://jmp2.uk/stvp-MXBB2600005BF
+
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/d79846c9-0e39-4dac-a91a-2e7687a22d5a/FreeTVEstelar_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV",FreeTV Estelar
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16197
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/freetvaccion.png" group-title="FreeTV",FreeTV Acción
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/c78d6bd6-fac4-4335-9ece-3ef8eebc7059/FreeTVFamily_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV",FreeTV Familia
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16196
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/ae3965b3-8f25-47e2-b662-d855b45440dc/FreeTVSureno_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV",FreeTV Sureño
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16201
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/9a55c004-93af-4da6-83e7-b272648ea971/FreeTVDrama_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV",FreeTV Drama
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16198
+#EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https:%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F16a5a06f-8a9e-4364-bce5-56f228f88c17%2FFreeTVHorror_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV",FreeTV Terror
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16194
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/b9a70547-ded2-4a10-8285-15cfc67382e7/FreeTV_live__1_.jpg" group-title="FreeTV",FreeTV Live
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16195
+#EXTINF:-1 tvg-logo="https://directorioa1.com/wp-content/uploads/2020/06/logo-freetv-blog-directorioa1.jpg" group-title="FreeTV",FreeTV Clásico
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16199
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/4f7d6948-9545-49e6-b6bd-9da68c67705e/FreeTVBanda_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV",FreeTV Banda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16465
+#EXTINF:-1 tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2025/03/26/1743028190AhN4NcSu8L-300x300-square.png" group-title="FreeTV",Mi Raza Canal
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=669e9bb2aaf074dd9e077ec4&AVS_SSAIID=682cf5926174da110b0a33bc&AV_CHANNELID=682cf3cdef36408d490324be&AV_IS_LIVE=1
+#EXTINF:-1 tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2025/03/26/1743028543DGdNGBXCOU-300x300-square.png" group-title="FreeTV",Mi Raza Canal Plus
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=669e9bb2aaf074dd9e077ec4&AVS_SSAIID=682cf5bc383518db880b103b&AV_CHANNELID=682cf3fbeff04d2be407a5f6&AV_IS_LIVE=1
+#EXTINF:-1 tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2025/07/01/1751333788lNZ0MTgbtO-300x300-square.png" group-title="FreeTV",Mi Miedo Canal
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=669e9bb2aaf074dd9e077ec4&AVS_SSAIID=68633d4ac3302588b109f253&AV_CHANNELID=68633d1213887c7ac20827fb&AV_IS_LIVE=1
