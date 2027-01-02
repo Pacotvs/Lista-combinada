@@ -409,7 +409,7 @@ https://tv.alterna.ar/web/live.m3u8
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 #EXTINF:-1 group-title="Películas",Canal Extremadura
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca Deportes Premium
+#EXTINF:-1 group-title="Pluto TV",Azteca Deportes Premium
 https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/65cf60d166eec80008724e6f/master.m3u8?advertisingId=&appName=web&appVersion=8.0.0&deviceDNT=0&deviceId=11111111-2222-3333-4444-555555555555&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=11111111-2222-3333-4444-555555555555&userId=
 #EXTINF:-1 group-title="Deportes",AYM Sports TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=14080&avod=1&coppa=0&livestream=1
@@ -419,7 +419,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=13772&avod=1&coppa=0&lives
 https://amg00658-amg00658c11-lg-us-7531.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-deportesus-lgus/playlist.m3u8
 #EXTINF:-1 group-title="Deportes",Bicolor+
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
-#EXTINF:-1 group-title="Deportes",Pluto TV Peleas
+#EXTINF:-1 group-title="Pluto TV",Pluto TV Peleas
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e98b0447665f200078caded/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=00000000-0000-0000-0000-000000000000&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=true&sid=00000000-0000-0000-0000-000000000001&userId=
 #EXTINF:-1 group-title="Deportes",CG MMA En Español
 https://jmp2.uk/stvp-MX42000038S
